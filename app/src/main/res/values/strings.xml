@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YTProLite</string>
+    <string name="quick_reply_hint">Quick reply likhein...</string>
+    <string name="send_reply">Reply Bhejein</string>
+</resources>

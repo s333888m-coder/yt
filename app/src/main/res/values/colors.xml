@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F0F0F</color>
+    <color name="surface_dark">#1A1A1A</color>
+    <color name="surface_elevated">#262626</color>
+    <color name="accent_red">#FF2E2E</color>
+    <color name="accent_blue">#3EA6FF</color>
+    <color name="accent_green">#2BA640</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="chip_inactive">#2A2A2A</color>
+    <color name="chip_active">#FF2E2E</color>
+    <color name="divider">#2E2E2E</color>
+</resources>
