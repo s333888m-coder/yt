@@ -400,14 +400,12 @@ class MainActivity : AppCompatActivity(), YTBridgeListener {
         swBeep.isChecked = prefs.beepSoundEnabled
         swVoice.isChecked = prefs.voiceAnnounceEnabled
 
-        fun refreshTrackedText() {
+       fun refreshTrackedText() {
             val list = prefs.getTrackedChannels()
             tvList.text = if (list.isEmpty()) {
-                "No manual channels added yet.
-(In-app Subscriptions Blue-Dot, Live & Reply scanner is ACTIVE automatically)"
+                "No manual channels added yet.\n(In-app Subscriptions Blue-Dot, Live & Reply scanner is ACTIVE automatically)"
             } else {
-                list.joinToString("
-") { "• ${it.name} (${it.channelId})" }
+                list.joinToString("\n") { "• ${it.name} (${it.channelId})" }
             }
         }
         refreshTrackedText()
